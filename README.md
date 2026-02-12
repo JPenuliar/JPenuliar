@@ -1,15 +1,15 @@
-👋 Hi, I’m **@JPenuliar**
+👋 Hey there! I’m **@JPenuliar**
 
-- 👀 **Interests:**  
-  Qlik • Python • JavaScript • REST APIs (NetSuite, Microsoft Graph) • Energy & EPC Data • UK Planning Data • Ordnance Survey • ONS (Office for National Statistics) • Data Science • Geospatial & Open Data
+- 👀 **Stuff I geek out about:**  
+  Qlik magic, Python tinkering, JavaScript experiments, REST APIs (NetSuite, MS Graph), UK energy & EPC data, planning data rabbit holes, Ordnance Survey maps, ONS datasets, and anything that smells like data science.
 
-- 🌱 **Currently Learning:**  
-  Advanced data engineering patterns, automation with cloud APIs, and scalable analytics pipelines.
+- 🌱 **Currently learning:**  
+  How to make APIs behave, build smoother data pipelines, and automate the boring bits so I can focus on the fun ones.
 
-- 💞️ **Looking to Collaborate On:**  
-  Data integrations, Qlik solutions, API‑driven automations, geospatial analysis workflows, and open‑data projects in energy or planning.
+- 💞️ **Let’s team up if you’re into:**  
+  Qlik builds, API-powered workflows, geospatial adventures, or open‑data projects that make you say “ooh that’s neat.”
 
-- 📫 **How to Reach Me:**  
+- 📫 **Find me here:**  
   www.linkedin.com/in/jonathan-penuliar-327856ba
 <!---
 JPenuliar/JPenuliar is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
