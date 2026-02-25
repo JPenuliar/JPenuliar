@@ -1,0 +1,47 @@
+DerivedYears1:
+
+Load *,
+Year(initial_date1) as derived_year1
+;
+    
+Load
+* inline [
+initial_date1
+'1/1/2022'
+'1/1/2023'
+'1/1/2024'
+];
+
+DerivedYears2:
+
+Load
+Year(initial_date2) as derived_year2
+;
+    
+Load
+* inline [
+initial_date2
+'1/1/2022'
+'1/1/2023'
+'1/1/2024'
+];
+
+DerivedYears3:
+
+Load Year(initial_date3) as derived_year3,
+* inline [
+initial_date3
+'1/1/2022'
+'1/1/2023'
+'1/1/2024'
+];
+
+DerivedYears4:
+
+Load Year(initial_date4) as derived_year4
+inline [
+initial_date4
+'1/1/2022'
+'1/1/2023'
+'1/1/2024'
+];

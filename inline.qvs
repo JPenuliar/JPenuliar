@@ -1,0 +1,9 @@
+Products:
+
+Load * Inline [
+Product_ID, Supplier_Name, Product_Category
+1, Paracel, Home Decor
+2, PageWave, Electronics
+3, Talarian, Software
+4, Userland, Appliances
+];
